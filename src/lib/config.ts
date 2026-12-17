@@ -1,4 +1,6 @@
-const FALLBACK_SITE_URL = "https://shubhamsharma.vercel.app";
+const FALLBACK_SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://shubhamsharma10x.vercel.app";
 
 function normalizeUrl(raw: string | undefined): string {
   const val = (raw ?? "").trim();

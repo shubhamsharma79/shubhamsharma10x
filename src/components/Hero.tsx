@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Image from "next/image";
 import { Download, ArrowDownRight, MapPin } from "lucide-react";
 import { portfolio } from "@content/portfolio";
 import { Badge } from "@/components/ui/badge";
@@ -92,11 +93,13 @@ export function Hero() {
 
                 <div className="relative aspect-[4/4.6] w-full bg-navy">
                   {photoStage !== "monogram" ? (
-                    <img
+                    <Image
+                      fill
+                      priority
                       src={currentSrc}
                       alt={`${portfolio.person.name} — ${portfolio.person.role}`}
                       onError={handleImageError}
-                      className="h-full w-full object-cover object-top"
+                      className="object-cover object-top"
                     />
                   ) : (
                     <div className="flex h-full w-full flex-col items-center justify-center bg-navy text-white">

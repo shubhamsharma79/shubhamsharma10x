@@ -56,7 +56,7 @@ export const portfolio = {
     experience: "5+ years",
     oneLineValue:
       "I coordinate defence-sector bids, B2B sales pipelines, and cross-functional project execution so complex deals move from enquiry to closure without losing momentum.",
-    primaryPhoto: "/images/profile.webp",
+    primaryPhoto: "/images/profile.jpg",
     fallbackPhoto:
       "https://raw.githubusercontent.com/Shubhamsharma10x563/shubhamsharma-portfolio/main/public/images/profile.webp",
     resumePath: "/assets/Shubham_Sharma_Resume.pdf",
